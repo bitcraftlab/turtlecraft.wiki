@@ -70,4 +70,4 @@ for(var i=0; i<10000; i++) {
 }
 ```
 
-![tile](http://i.imgur.com/FF2Zy7m.png)![tile](http://i.imgur.com/FF2Zy7m.png)![tile](http://i.imgur.com/FF2Zy7m.png)![tile](http://i.imgur.com/FF2Zy7m.png)![tile](http://i.imgur.com/FF2Zy7m.png)![tile](http://i.imgur.com/FF2Zy7m.png)
+<img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left"><img src="http://i.imgur.com/FF2Zy7m.png" align="left">
