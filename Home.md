@@ -1,3 +1,25 @@
+<a href="http://www.flickr.com/photos/forresto/8447807698/" title="cross-folded by fo.ol, on Flickr"><img src="http://farm9.staticflickr.com/8373/8447807698_d61b0707ba.jpg" width="375" height="500" alt="cross-folded" align="right"></a> [Swiss Cross](http://forresto.github.com/turtle-svg/#code/jY7LDoIwEEX3/Yq7LIlIwWCMRFcuXfoDDZliEyimlLow/LsFNUaN0d2cM3ceSYKdlWdIWCp722lP6E6ypFjputamQrCe1sxLi46qhozbk6ncERukecFUb0qnW4PeaMe1IytHjHBhgFZ4KmwhbhpvYcRIo2JqWC7mWX6HrynFX175Ff9n6cAG1rSeDi1fiBkyEazrrRk5WQWY5pah+Dz+aF0B)
+
+    // Draw a recursive space-filling curve:
+    var segmentLength = 15;
+    function unit(iteration) {
+      if (iteration > 0) {
+        unit(iteration - 1);
+        r(0.25);
+        unit(iteration - 1);
+        f(segmentLength);
+        unit(iteration - 1);
+        r(0.25);
+        unit(iteration - 1);
+      }
+    }
+    moveTo(30, 20);
+    turnTo(3/8);
+    unit(6);
+    f(segmentLength);
+    unit(6);
+
+
 <img src="http://i.imgur.com/CTOJf52.png" align="right"> [golden spirograph](http://forresto.github.com/turtle-svg/#code/PY/NUsMgFIX3PMVZgjgCSbtK03VdOOPCF8BILDM0VIh1HCfvLn+6uXAv57ucIwTevXszC+LVBu3w+g0ldphsmJyBDlMkNx3wfHrECKrA8aTX80P8CCvdMwaBbiBk/lym1fqlLaNx0s6wHwJk2CZUDqkR4uJv5sXTTt6jkyzPvs7WGYpC4AiFglUwrub6xzYlaBkeKsBQxcBMFRva3VEl6r67HOZ/nknOa7eVWlVjO0WOmZ83shHSrPYyeVX7bJbMPoCWRKMcYA/dLlXOq4sWvc9SpD7Qvvy9/QI=)
 
     // golden spiral by 1/4 circle arcs
