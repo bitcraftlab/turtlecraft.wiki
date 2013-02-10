@@ -20,6 +20,8 @@
     unit(6);
 
 
+***
+
 <img src="http://i.imgur.com/CTOJf52.png" align="right"> [golden spirograph](http://forresto.github.com/turtle-svg/#code/PY/NUsMgFIX3PMVZgjgCSbtK03VdOOPCF8BILDM0VIh1HCfvLn+6uXAv57ucIwTevXszC+LVBu3w+g0ldphsmJyBDlMkNx3wfHrECKrA8aTX80P8CCvdMwaBbiBk/lym1fqlLaNx0s6wHwJk2CZUDqkR4uJv5sXTTt6jkyzPvs7WGYpC4AiFglUwrub6xzYlaBkeKsBQxcBMFRva3VEl6r67HOZ/nknOa7eVWlVjO0WOmZ83shHSrPYyeVX7bJbMPoCWRKMcYA/dLlXOq4sWvc9SpD7Qvvy9/QI=)
 
     // golden spiral by 1/4 circle arcs
@@ -46,6 +48,8 @@
       r(3/4);
     }
 
+***
+
 <img src="http://i.imgur.com/Z8vr58F.png" align="right"> [Swirl necklace](http://forresto.github.com/turtle-svg/#code/JY7BCoMwEETv+Yo5plUwrVQo6rWnHvsDwSYQiK5soh6K/94Y9zTMewy7akbYHHv0sMs0REeTDNHMoYTVwwU/AVhiyDWZrlctXJd5CkVxciAuPL2NjfJWZYgC7kzXY6XN0kireRFvmr/ykbtd7K0QR/8heVeqRK1UIqKqMC4+utmbALKoodlgIPIifyuf6Uo0TZPsPw==)
 
     var swirl = function(steps, fac) {
@@ -59,6 +63,8 @@
     
     // multiples of 3 are cool
     swirl(9999, 666);
+
+***
 
 <img src="http://i.imgur.com/mbqdAIc.png" align="right"> [Groovy pentagon](http://forresto.github.com/turtle-svg/#code/JY07CoBADET7PcWUkRWNhdXqYcQPBERl46cQ7+4au2HeG+bsIvSSOKPFdCz9LutCuo+b5lAZRs1wO2BaI+hMrrQcII0ZKXj/82SQZMHSTFVpU3hwwcy1gcc9wdkVVTVzjq9+AQ==)
 
