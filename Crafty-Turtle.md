@@ -4,7 +4,7 @@ The turtle can either walk on the front or on the back side of the canvas.
 Every **move** command corresponds to pushing the needle through the canvas
 at the given position.
 
-## Examples
+## Introduction
 
 ### Running Stitch
 
