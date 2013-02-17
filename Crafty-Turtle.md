@@ -47,7 +47,10 @@ after every cross-stitch like this:
 
     x(50); f(10); x(50); f(10); x(50);
 
+Here is what you get:
 
-
+| Front View                  | Back View                  |
+| --------------------------- | -------------------------- |
+|![front view](xxx-front.png) | ![back view](xxx-back.png) |
 
 
