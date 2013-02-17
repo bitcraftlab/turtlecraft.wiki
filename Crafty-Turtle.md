@@ -4,8 +4,11 @@ The **Crafty Turtle** is a turtle for computational design of **hand embroidery*
 ## Introduction
 
 The turtle can either walk on the front or on the back side of the canvas.  
-Every **move** command corresponds to pushing the needle through the canvas
-at the given position.
+After every **moveForward** command the turtle passes over to the other side.
+
+The turtle represents your embroidery needle.  
+So moving the turtle corresponds to moving the needle by some
+distance and then pushing it through the canvas.
 
 ### Running Stitch
 
@@ -66,3 +69,5 @@ Here is what you get:
 |![front view](xfxfx-front.png) | ![back view](xfxfx-back.png) |
 
 
+### Get Crafty!
+Now that you understood the basics, check out the [[Crafty Turtle Examples]].
