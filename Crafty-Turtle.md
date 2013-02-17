@@ -1,14 +1,15 @@
-The **crafty turtle** is a turtle for computational design of **hand embroidery**.
+
+The **Crafty Turtle** is a turtle for computational design of **hand embroidery**.
+
+## Introduction
 
 The turtle can either walk on the front or on the back side of the canvas.  
 Every **move** command corresponds to pushing the needle through the canvas
 at the given position.
 
-## Introduction
-
 ### Running Stitch
 
-The [[Running Stitch|http://en.wikipedia.org/wiki/Running_stitch]] is the most simple stitch:
+The [Running Stitch](http://en.wikipedia.org/wiki/Running_stitch) is the most simple stitch:
 
     moveForward(50);
     moveForward(50);
@@ -17,6 +18,12 @@ The [[Running Stitch|http://en.wikipedia.org/wiki/Running_stitch]] is the most s
 Or simply:
 
     f(50); f(50); f(50);
+    
+The result looks like this:
+
+| Front View                  | Back View                  |
+| --------------------------- | -------------------------- |
+|![front view](fff-front.png) | ![back view](fff-back.png) |
 
 ### Cross-Stitch
 
@@ -40,7 +47,12 @@ Now we can simply type:
 
 This creates three cross stitches in a row.  
 Since each cross stitch is made up of 3 moves, we always end up on a different
-side of the canvas after each cross-stitch.
+side of the canvas after each cross-stitch:
+
+| Front View                  | Back View                  |
+| --------------------------- | -------------------------- |
+|![front view](xxx-front.png) | ![back view](xxx-back.png) |
+
 
 To obtain a sequence of evenly spaced cross stitches, we can simply add a running stitch
 after every cross-stitch like this:
@@ -49,8 +61,8 @@ after every cross-stitch like this:
 
 Here is what you get:
 
-| Front View                  | Back View                  |
-| --------------------------- | -------------------------- |
-|![front view](xxx-front.png) | ![back view](xxx-back.png) |
+| Front View                    | Back View                    |
+| ----------------------------- | ---------------------------- |
+|![front view](xfxfx-front.png) | ![back view](xfxfx-back.png) |
 
 
