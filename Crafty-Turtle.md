@@ -1,4 +1,3 @@
-
 The **Crafty Turtle** is a turtle for computational design of **hand embroidery**.
 
 ## Introduction
@@ -70,4 +69,4 @@ Here is what you get:
 
 
 ### Get Crafty!
-Now that you understood the basics, check out the [[Crafty Turtle Examples]].
+Now that you understood the basics, check out the [[Crafty Turtle Walk Examples]].
