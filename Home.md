@@ -14,6 +14,9 @@ You can find some examples here:
 * [[Crafty Turtle Walk Examples]]
 * [[Crafty Turtle Plot Examples]]
 * [[Darth Vader Curve Example]]
+* [[Batman Curve Filling Example]]
+
+
 * [[Laser Turtle Examples]]
 
 
