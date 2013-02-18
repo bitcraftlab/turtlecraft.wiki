@@ -1,5 +1,7 @@
+# Crafty Turtle Walk Examples
  
-Below are a couple of examples for the Crafty Turtle
+Below are a couple of examples for the Crafty Turtle.  
+They show how to create patterns using only relative **walk** and **turn** moves.
  
 ### Spirograph
 
