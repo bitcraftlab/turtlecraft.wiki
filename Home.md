@@ -5,6 +5,16 @@ It is based on the [Laser Turtle](https://github.com/forresto/turtle-svg) by For
 
 You can switch between turtle modes using the menu on the top left.
 
+### Workshops ###
+
+Do you want to use the Crafty Turtle to actually craft things? 
+@bitcraftlab is offering workshops!
+
+*Next up:*
+
+* [[TurtleCraft Embroidery Workshop]] — April 2013 — Berlin
+
+
 ### Code Examples ###
 
 Crafty turtle programs are javascript programs, with a couple of turtle commands
