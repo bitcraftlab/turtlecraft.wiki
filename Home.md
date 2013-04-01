@@ -7,8 +7,8 @@ You can switch between turtle modes using the menu on the top left.
 
 ### Workshops ###
 
-Do you want to use the Crafty Turtle to actually craft things? 
-@bitcraftlab is offering workshops!
+Do you want to use the Crafty Turtle to actually craft things?  
+[@bitcraftlab](https://twitter.com/bitcraftlab) is offering workshops!
 
 *Next up:*
 
