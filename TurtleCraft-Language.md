@@ -6,7 +6,7 @@ If you already know how to program in Javascript check out the [[Command Referen
 
 ## Intro to Turtle Programming #
 
-Programming Languages, can roughly be separated into imperative and declarative programming languages.
+Programming Languages can roughly be separated into imperative and declarative programming languages.
 In declarative programming you specify a problem, and then leave it to the computer to figure out
 how to solve it. In imperative programming you are in total control.
 
@@ -21,8 +21,7 @@ the turtles can understand.
 Turtles are not only extremly cute, they are also extremely simple minded.
 
 ### Turtle Commands ###
-
-There are two kinds of turtle commands: *relative* and *absolute* turtle commands.  
+ 
 If you want a cheat sheet of all turtle commands,
 please check out the [[Command Reference]].
 
@@ -142,7 +141,7 @@ Here is a simple example of a *function definition*:
 	}
 
 Now any time you want to perform this sequence of commands, all you need to
-do is call the ``xstitch`` function like this:
+do is call the ``mystitch`` function like this:
 
 	mystitch();
 	mystitch();
@@ -151,7 +150,7 @@ do is call the ``xstitch`` function like this:
 ### Commands with Parameters ###
 
 But, what if you want to create stitches of variable size?  
-Of course you could simply reassign variables before you call the ``xstitch`` function:
+Of course you could simply reassign variables before you call the ``mystitch`` function:
 
 	var d = 10; 
 	var alpha = 1/4;
