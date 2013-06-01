@@ -10,9 +10,14 @@ You can switch between turtle modes using the menu on the top left.
 Do you want to use the Crafty Turtle to actually craft things?  
 [@bitcraftlab](https://twitter.com/bitcraftlab) is offering workshops!
 
-*Next up:*
+*Past Workshops*
 
-* [[TurtleCraft Embroidery Workshop]] — April 2013 — Berlin
+* [[TurtleCraft Embroidery Workshop]] — April 2013 — Berlin, Germany
+* TurtleCraft Workshop at Makershop Festival - June 2013 — Mulhouse, France
+
+*Next up*
+
+* [[Stickmuster Programmieren]] at GPN - June 2013 — Karlsruhe, Germany
 
 
 ### Code Examples ###
