@@ -13,7 +13,7 @@ Do you want to use the Crafty Turtle to actually craft things?
 *Past Workshops*
 
 * [[TurtleCraft Embroidery Workshop]] — April 2013 — Berlin, Germany
-* TurtleCraft Workshop at Makershop Festival - June 2013 — Mulhouse, France
+* TurtleCraft Workshop at Makershop Festival - May 2013 — Mulhouse, France
 
 *Next up*
 
